@@ -1,4 +1,6 @@
-## `rake events:dump`
+## Dumping log data
+
+### `rake events:dump`
 
 The event dump outputs a CSV with the following columns:
 
@@ -22,7 +24,7 @@ Example output:
 
 [logeventrb]: https://github.com/learning-layers/achrails/blob/master/app/models/log_event.rb
 
-## `rake events:names`
+### `rake events:names`
 
 Outputs names of entities used in the log dump in JSON format.
 
